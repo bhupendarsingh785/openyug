@@ -2,7 +2,7 @@
   "paused": false,
   "learn_count": 13,
   "last_learn": "2026-11-15T18:17:35Z",
-  "score": 99,
+  "score": 100,
   "history": [
     {
       "at": "2026-11-11T21:40:21Z",
@@ -71,23 +71,6 @@
     }
   ],
   "brain": [
-    {
-      "at": "2026-11-17T02:57:44Z",
-      "chuna": [
-        "Har baar: data kitna purana hai batao",
-        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)",
-        "sujhav: OpenYug aur Arjun Engine ko aur taakatwar kaise banayein"
-      ],
-      "wajah": [
-        "Swag ke 1 aadesh bache hain",
-        "aaj ke din ki pehli baat likhni hai",
-        "is hafte ke sujhav abhi nahi likhe"
-      ],
-      "hua": [
-        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye) (nahi hua)",
-        "sujhav: OpenYug aur Arjun Engine ko aur taakatwar kaise banayein (nahi hua)"
-      ]
-    },
     {
       "at": "2026-11-17T13:30:47Z",
       "chuna": [
@@ -1076,6 +1059,23 @@
     },
     {
       "at": "2026-12-13T23:50:54Z",
+      "chuna": [
+        "Har baar: data kitna purana hai batao",
+        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)",
+        "sujhav: OpenYug aur Arjun Engine ko aur taakatwar kaise banayein"
+      ],
+      "wajah": [
+        "Swag ke 1 aadesh bache hain",
+        "aaj ke din ki pehli baat likhni hai",
+        "is hafte ke sujhav abhi nahi likhe"
+      ],
+      "hua": [
+        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye) (nahi hua)",
+        "sujhav: OpenYug aur Arjun Engine ko aur taakatwar kaise banayein (nahi hua)"
+      ]
+    },
+    {
+      "at": "2026-12-14T14:17:09Z",
       "chuna": [
         "Har baar: data kitna purana hai batao",
         "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)",
